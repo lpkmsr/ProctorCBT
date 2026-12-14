@@ -5,5 +5,5 @@
  * JANGAN menaruh token, sandi, atau API key apa pun di file ini.
  */
 window.APP_CONFIG = {
-  GAS_URL: 'https://script.google.com/macros/s/GANTI_DENGAN_ID_DEPLOYMENT/exec'
+  GAS_URL: 'https://script.google.com/macros/s/AKfycbyMpDdG5v5oNd0rlEu24k0y9C9vP0oRFWHMvvvXzMthfq6ICHohDkL32ULYHPPjhSaY/exec'
 };
